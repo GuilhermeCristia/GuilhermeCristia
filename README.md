@@ -57,18 +57,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-## Projetos em destaque
-
-| Projeto | O que faz | Tecnologias |
-| --- | --- | --- |
-| [agendamento-medico](https://github.com/GuilhermeCristia/agendamento-medico) | Sistema de agendamento de consultas com API REST e interface web | TypeScript, Node.js, Express, React, MySQL |
-| [flashcards_inteligentes](https://github.com/GuilhermeCristia/flashcards_inteligentes) | App de estudos com flashcards, modo de revisão e gráficos de desempenho, 100% offline | Flutter, Dart, Hive, Provider |
-| [projeto_evasao_escolar](https://github.com/GuilhermeCristia/projeto_evasao_escolar) | Análise dos microdados do Censo Escolar (INEP) e modelo que prevê o risco de evasão no ensino médio | Python, pandas, scikit-learn |
-| [projeto_seguranca_publica](https://github.com/GuilhermeCristia/projeto_seguranca_publica) | Análise dos indicadores do Anuário Brasileiro de Segurança Pública por estado, região e ano | Python, pandas, seaborn |
-| [analise-vendas](https://github.com/GuilhermeCristia/analise-vendas) | Pipeline de limpeza, análise e dashboard de vendas | Python, pandas, Streamlit |
-| [empresa-analytics](https://github.com/GuilhermeCristia/empresa-analytics) | Score de performance de funcionários com dashboard e relatório em PDF | Python, pandas, seaborn, FPDF |
-| [cadastro-paciente-tdd](https://github.com/GuilhermeCristia/cadastro-paciente-tdd) | Cadastro de pacientes desenvolvido com Test-Driven Development | Python, unittest, pytest |
-| [controle_rapido](https://github.com/GuilhermeCristia/controle_rapido) | App para registrar despesas do dia a dia por categoria, com total em reais | Flutter, Dart, Hive, Provider |
 
 ## Publicação
 
