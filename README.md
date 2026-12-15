@@ -75,9 +75,3 @@
 **Engenharia de Software aplicada à saúde mental: proposta de integração de escalas clínicas ao e-SUS PEC**<br>
 Lima, D. L. G.; Cutrim, G. C. S.; Oliveira Sobrinho, M. V. *Revista Tópicos*, v. 4, n. 38, 2026.
 [DOI 10.70773/revistatopicos/792462023](https://doi.org/10.70773/revistatopicos/792462023)
-
-## Atividade
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GuilhermeCristia&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade no GitHub">
-</p>
